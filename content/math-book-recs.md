@@ -124,4 +124,6 @@ lean](https://leanprover-community.github.io/mathematics_in_lean/)
 
 --------------------------------------------------------------------------------
 
-if you like any of the above things and want to talk more about them in depth, feel free to reach out either on [twitter](x.com/spikedoanz) or [email](mailto:spikedoanz@gmail.com)
+if you like any of the above things and want to talk more about them in depth,
+feel free to reach out either on [twitter](x.com/spikedoanz) or
+[email](mailto:spikedoanz@gmail.com)
