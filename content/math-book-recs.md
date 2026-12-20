@@ -120,3 +120,8 @@ lean](https://leanprover-community.github.io/mathematics_in_lean/)
 > get into the field.
 > 
 > note: please download it from github and do it in vscode instead of in the browser.
+
+
+--------------------------------------------------------------------------------
+
+if you like any of the above things and want to talk more about them in depth, feel free to reach out either on [twitter](x.com/spikedoanz) or [email](mailto:spikedoanz@gmail.com)

@@ -19,6 +19,8 @@ gmail dot com.
 
 #### posts
 
+2026-12-19 :: [[math-book-recs|math books that i like]]
+
 2026-08-14 :: [[spikisms|spikisms]]
 
 2026-05-10 :: <a href="/the-surface-on-which-the-lp-ball-is-a-true-circle/" data-router-ignore>the surface on which the L<sub>p</sub> ball is a true circle</a>
