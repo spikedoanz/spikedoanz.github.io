@@ -19,6 +19,8 @@ gmail dot com.
 
 #### posts
 
+2026-12-25 :: [[nihongo-benkyou-shimasu| learning japanese on a gaming handheld]]
+
 2026-12-19 :: [[math-book-recs|math books that i like]]
 
 2026-08-14 :: [[spikisms|spikisms]]
