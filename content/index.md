@@ -30,9 +30,6 @@ gmail dot com.
 2026-02-25 :: [[how-i-self-hosted-zulip-and-escaped-the-permanent-underclass|how i self hosted zulip and escaped the permanent underclass]]
 
 
-2026-01-11 :: <a href="https://supaiku.com/time-monetary-theory.pdf"
-data-router-ignore>Towards a Time Theory of Money</a>
-
 2025-12-12 :: [[what-does-a-lean-proof-prove| what does a lean proof prove]]
 
 2025-10-10 :: [[on-llm-agents|on llm agents]]
